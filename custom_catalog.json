@@ -1161,7 +1161,7 @@
       "doTERRA a Háztartásban",
       "Szuper akciók"
     ],
-    "inventory_quantity": 2,
+    "inventory_quantity": 0,
     "inventory_policy": 1
   },
   {
@@ -2318,7 +2318,7 @@
     "title": "doTerra Grapefruit olaj 15 ml",
     "link": "https://wellshop.hu/onallo-doterra-olaj-grapefruit-15-ml",
     "description": "A fanyar, kesernyés ízéről ismert grépfrút egy örökzöld citrusfa gömbölyded, narancs- és citromsárgás termése. A grépfrút esszenciális olajat a gyümölcs héjának külső rétegéből vonják ki, és számos használati módja és előnyös tulajdonsága, valamint frissítő aromája és karakteres íze miatt is becsülik.",
-    "price": 12405,
+    "price": 9676,
     "image_link": "https://wellshop.hu/img/95078/Grapefruit-15ml-001",
     "categories": [
       "doTERRA olajok",
@@ -2733,7 +2733,7 @@
       "Alvás és Stresszoldás",
       "Bőrápolás és szépség"
     ],
-    "inventory_quantity": 2,
+    "inventory_quantity": 0,
     "inventory_policy": 1
   },
   {
@@ -3112,7 +3112,7 @@
       "Légzés és allergia",
       "Immunerősítés és Védelem"
     ],
-    "inventory_quantity": 2,
+    "inventory_quantity": 0,
     "inventory_policy": 1
   },
   {
@@ -3526,7 +3526,7 @@
     "title": "doTerra Majoranna olaj 15 ml, Majoram",
     "link": "https://wellshop.hu/onallo-doterra-olaj-majoranna-15-ml",
     "description": "Az ókori görögök és rómaiak számára a majoránna a boldogságot szimbolizálta. A fűszerként sokak által kedvelt majoránna esszenciális olaj igazán különleges ételízesítő. Gyógynövényes íze remekül illik levesekhez, ragukhoz, öntetekhez és szószokhoz.",
-    "price": 15207,
+    "price": 11862,
     "image_link": "https://wellshop.hu/img/95078/Majoram-15ml-001",
     "categories": [
       "doTERRA olajok",
@@ -4394,7 +4394,7 @@
       "Immunerősítés és Védelem",
       "doTERRA On Guard ™ - Immunrendszer"
     ],
-    "inventory_quantity": 2,
+    "inventory_quantity": 0,
     "inventory_policy": 1
   },
   {
@@ -6106,7 +6106,7 @@
     "title": "doTerra SuperMint™ fogkrém",
     "link": "https://wellshop.hu/SuperMint-fogkrem",
     "description": "Emelje új szintre a mindennapi fogmosást! A dōTERRA SuperMint fogkrém hidroxi-apatittal erősíti a fogzománcot, míg fluoridmentes formulája kirobbanóan friss, hűsítő mentás érzetet hagy a szájban, miközben kíméletesen fehérít.",
-    "price": 5601,
+    "price": 7467,
     "image_link": "https://wellshop.hu/img/95078/supermint-toothpaste-001",
     "categories": [
       "doTERRA olajok",
@@ -6119,7 +6119,7 @@
       "Bőrápolás és szépség",
       "doTERRA Szájápolás"
     ],
-    "inventory_quantity": 2,
+    "inventory_quantity": 0,
     "inventory_policy": 1
   },
   {
@@ -6289,7 +6289,7 @@
       "Bőrápolás és szépség",
       "Immunerősítés és Védelem"
     ],
-    "inventory_quantity": 2,
+    "inventory_quantity": 0,
     "inventory_policy": 1
   },
   {
@@ -6621,7 +6621,7 @@
       "Energia",
       "Fókusz és Tanulás"
     ],
-    "inventory_quantity": 2,
+    "inventory_quantity": 0,
     "inventory_policy": 1
   },
   {
